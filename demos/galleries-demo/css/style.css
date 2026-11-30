@@ -10,7 +10,6 @@ img {
     object-fit: cover;
 }
 .sc {
-    width: 90%;
     max-width: 1080px;
     margin: 0px auto;
 }
@@ -29,4 +28,22 @@ img {
 }
 .cropped-grid-gallery img {
     height: 100%;
+}
+
+.horizontal-masonry-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.horizontal-masonry-gallery img {
+    height: 250px;
+    flex: 1;
+}
+
+.vertical-masonry-gallery {
+    columns: 3 auto;
+    column-gap: 24px;
+}
+.vertical-masonry-gallery img {
+    margin-bottom: 24px;
 }
