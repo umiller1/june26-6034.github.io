@@ -1,5 +1,5 @@
 @import url("https://use.typekit.net/ypw6rbr.css");
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Nabla&display=swap');
 @keyframes rotato {
     0% {
         transform: rotate(0deg);
@@ -194,5 +194,66 @@ header {
         url(../images/p6.jpg);
         background-size: cover;
         background-position: center;
+    }
+}
+
+#about {
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 20vh 1fr 20vh;
+    gap: 25px;
+    grid-template-areas:
+        "i1 i1 i2"
+        "i3 txt i4"
+        "i5 i6 i7"
+    ;
+}
+#about .content {
+    grid-area: txt;
+    display: grid;
+    grid-template-rows: max-content max-content 1fr;
+    container-type: inline-size;
+}
+#about .content p {
+    margin: 5px 0px 25px;
+}
+#about .content blockquote {
+    font-size: clamp(1.5rem, 100cqw, 2rem);
+    font-style: italic;
+    text-align: center;
+    position: relative;
+    align-self: center;
+    span {
+        color: #007BA7;
+        display: block;
+        font-family: "Bungee", sans-serif;
+        position: absolute;
+        top: -25px;
+        left: -10px;
+        z-index: -1;
+        font-size: 2.5em;
+    }
+}
+#about img {
+    height: 100%;
+    grid-area: i1;
+    &:nth-of-type(2) {
+        grid-area: i2;
+    }
+    &:nth-of-type(3) {
+        grid-area: i3;
+    }
+    &:nth-of-type(4) {
+        grid-area: i4;
+    }
+    &:nth-of-type(5) {
+        grid-area: i5;
+    }
+    &:nth-of-type(6) {
+        grid-area: i6;
+    }
+    &:nth-of-type(7) {
+        grid-area: i7;
     }
 }
